@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <title>Õpetajate hindamine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Õpetajate hindamine</h1>
+<button onclick="logout()">Logi välja</button>
+<select id="teacherSelect"></select>
+<input type="number" id="rating" min="1" max="5" value="5">
+<textarea id="comment"></textarea>
+<button onclick="rate()">Saada</button>
+<div id="teachers"></div>
+<script src="app.js"></script>
+</body>
+</html>
